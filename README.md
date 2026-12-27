@@ -3,8 +3,8 @@
 Raspberry Pi Pico 2 で動く、マルチティンバーの GM / GS シンセサイザーです。ドラムも含めてすべての音をその場で合成していて、サンプリング音源は使っていません。
 <br><img src="image/image.png" width="400">
 
-**紹介動画**（実機の音を録音）: [Raspberry Pi Pico2で動くシンセサイザー](https://youtu.be/-0W-I6oMZEM)
-<br><a href="https://youtu.be/-0W-I6oMZEM"><img src="https://img.youtube.com/vi/-0W-I6oMZEM/maxresdefault.jpg" width="400" alt="YouTube の紹介動画"></a>
+**紹介動画**（実機の音を録音）: [Raspberry Pi Pico2で動くシンセサイザー](https://youtu.be/toLdAIPXSvI)
+<br><a href="https://youtu.be/toLdAIPXSvI"><img src="https://img.youtube.com/vi/toLdAIPXSvI/maxresdefault.jpg" width="400" alt="YouTube の紹介動画"></a>
 
 ## 特徴
 
