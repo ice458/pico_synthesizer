@@ -1,0 +1,9 @@
+build
+__pycache__/
+host/render
+host/render-asan
+/video/
+*.mp4
+tools/video/
+tools/test/demo_rec.py
+tools/arrange/
